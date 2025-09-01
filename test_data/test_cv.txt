@@ -1,0 +1,29 @@
+
+        Ahmet Yılmaz
+        ahmet.yilmaz@email.com
+        +90 555 123 4567
+
+        PROFİL
+        5 yıllık deneyime sahip Python geliştiricisi. Web uygulamaları ve API geliştirmede uzman.
+
+        DENEYİM
+        Senior Python Developer - ABC Teknoloji (2019-2024)
+        • FastAPI ve Django ile web servisleri geliştirme
+        • PostgreSQL ve MongoDB veritabanı tasarımı
+        • Docker ve Kubernetes ile containerization
+        • AWS bulut servisleri yönetimi
+
+        Junior Developer - XYZ Yazılım (2017-2019)
+        • Python ve JavaScript ile web uygulamaları
+        • SQL veritabanı optimizasyonu
+
+        EĞİTİM
+        Bilgisayar Mühendisliği Lisans - İstanbul Teknik Üniversitesi (2013-2017)
+
+        BECERİLER
+        • Programlama: Python, JavaScript, SQL
+        • Framework'ler: Django, FastAPI, React
+        • Veritabanları: PostgreSQL, MongoDB, Redis
+        • DevOps: Docker, Kubernetes, AWS, Git
+        • Diğer: Machine Learning, NLP, REST API
+        
